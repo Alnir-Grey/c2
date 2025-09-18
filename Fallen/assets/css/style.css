@@ -1,0 +1,10 @@
+img {
+    width: 250px;
+    text-align: center;
+}
+table{
+    width: 70%; 
+    margin:0 auto;
+    border: 2px solid #424242;
+    border-spacing: 15px;
+}
